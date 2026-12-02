@@ -35,7 +35,12 @@ body {
   border-bottom: 1px solid var(--border);
 }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-.logo { font-size: 1.25rem; font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: -0.02em; }
+.logo {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-size: 1.25rem; font-weight: 700; color: var(--text);
+  text-decoration: none; letter-spacing: -0.02em;
+}
+.logo-mark { width: 24px; height: 24px; border-radius: 6px; flex-shrink: 0; }
 .logo-accent { color: var(--accent); }
 .nav-links { display: flex; gap: 28px; }
 .nav-links a { color: var(--text-dim); text-decoration: none; font-size: 0.925rem; transition: color 0.15s; }
