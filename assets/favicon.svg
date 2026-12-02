@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 512 512">
+  <!-- Terasia favicon — monogram T disederhanakan untuk ukuran kecil -->
+  <rect width="512" height="512" rx="120" fill="#0B111E"/>
+  <path d="M120 176 H392" stroke="#F1F5F9" stroke-width="32" stroke-linecap="round"/>
+  <path d="M256 176 V336" stroke="#F1F5F9" stroke-width="32" stroke-linecap="round"/>
+  <circle cx="256" cy="384" r="30" fill="#3B82F6"/>
+  <circle cx="120" cy="176" r="24" fill="#3B82F6"/>
+  <circle cx="392" cy="176" r="24" fill="#3B82F6"/>
+</svg>

@@ -15,9 +15,9 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary">
 <meta name="description" content="Terasia membuat data IoT berbicara: gabungkan sensor, dokumen, dan data bisnis dalam satu workspace — cukup tanya dalam Bahasa Indonesia, chatbot membuatkan dashboard dan alert-nya. Data tetap berdaulat di Indonesia.">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261202">
 <link rel="stylesheet" href="css/tera.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 </head>
 <body>
 <a href="#konten" class="skip-link">Lompat ke konten</a>
@@ -25,10 +25,10 @@
 <!-- NAV -->
 <nav class="nav">
   <div class="container nav-inner">
-    <a href="#" class="logo">Tera<span class="logo-accent">sia</span></a>
-    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Buka menu"><span class="nav-toggle-bar" aria-hidden="true"></span></button>
-    <div class="nav-links" id="nav-links">
+    <a href="#" class="logo"><img class="logo-mark" src="/assets/logo.svg?v=20261202" width="24" height="24" alt="Logo Terasia">Tera<span class="logo-accent">sia</span></a>
+    <div class="nav-links">
       <a href="#workspace">Workspace</a>
+      <a href="#usecase">Use Case</a>
       <a href="#nilai">Nilai</a>
       <a href="#developer">Developer</a>
       <a href="#langkah">Cara Kerja</a>
@@ -78,7 +78,8 @@
       <div class="msg ai ok">✓ Dashboard <strong>Energi per Panel</strong> aktif. Alert terpasang —
       notifikasi ke <strong>#ops</strong> jika konsumsi &gt; 2.500 kWh/minggu.</div>
     </div>
-    <p class="demo-caption">Semua di atas: satu workspace, tanpa SQL, tanpa menunggu laporan.</p>
+    <p class="demo-caption">Satu workspace untuk data apa pun — energi gedung, mesin produksi,
+    keramaian ruang publik — tanpa SQL, tanpa menunggu laporan.</p>
   </div>
 </section>
 
@@ -130,10 +131,65 @@
   </div>
 </section>
 
+<!-- USE CASE VIDEOS -->
+<section id="usecase" class="section">
+  <div class="container">
+    <h2 class="statement">Lihat langsung.<br>Begini datanya bicara di lapangan.</h2>
+    <p class="section-sub">Video konsep skenario nyata — dari tagihan energi dan downtime mesin sampai deteksi
+    titik api. Semua lahir dari alur yang sama: perangkat dan data masuk ke satu workspace,
+    pertanyaan diajukan dalam bahasa biasa, jawaban dan peringatan keluar berangka.</p>
+    <div class="uc-grid">
+      <figure class="uc-item">
+        <video controls preload="none" playsinline poster="/media/videos/posters/usecase-energi.jpg">
+          <source src="/media/videos/usecase-energi.mp4" type="video/mp4">
+        </video>
+        <figcaption><strong>Tagihan energi naik lagi?</strong> Lonjakan konsumsi ketahuan dari data meter — sebelum tagihannya terbit.</figcaption>
+      </figure>
+      <figure class="uc-item">
+        <video controls preload="none" playsinline poster="/media/videos/posters/usecase-pabrik.jpg">
+          <source src="/media/videos/usecase-pabrik.mp4" type="video/mp4">
+        </video>
+        <figcaption><strong>Mesin utama mati mendadak lagi?</strong> Downtime produksi terpantau dan tercatat otomatis per lini.</figcaption>
+      </figure>
+      <figure class="uc-item">
+        <video controls preload="none" playsinline poster="/media/videos/posters/usecase-medis.jpg">
+          <source src="/media/videos/usecase-medis.mp4" type="video/mp4">
+        </video>
+        <figcaption><strong>Akreditasi gagal sebulan lagi?</strong> Kesiapan alat dan jadwal kalibrasi terlacak dari data — bukan lewat cek manual.</figcaption>
+      </figure>
+      <figure class="uc-item">
+        <video controls preload="none" playsinline poster="/media/videos/posters/usecase-ternak.jpg">
+          <source src="/media/videos/usecase-ternak.mp4" type="video/mp4">
+        </video>
+        <figcaption><strong>Sapi sakit ketahuan terlambat?</strong> Perubahan perilaku ternak terdeteksi dari kamera, sebelum gejala terlihat.</figcaption>
+      </figure>
+      <figure class="uc-item">
+        <video controls preload="none" playsinline poster="/media/videos/posters/usecase-hutan.jpg">
+          <source src="/media/videos/usecase-hutan.mp4" type="video/mp4">
+        </video>
+        <figcaption><strong>Titik api ketahuan terlambat?</strong> Deteksi dini hotspot dari sensor dan kamera di area rawan.</figcaption>
+      </figure>
+      <figure class="uc-item">
+        <video controls preload="none" playsinline poster="/media/videos/posters/usecase-hse.jpg">
+          <source src="/media/videos/usecase-hse.mp4" type="video/mp4">
+        </video>
+        <figcaption><strong>Keselamatan tidak bisa menunggu.</strong> Kondisi HSE area kerja terpantau; peringatan terkirim ke kanal yang sudah dipakai tim.</figcaption>
+      </figure>
+      <figure class="uc-item">
+        <video controls preload="none" playsinline poster="/media/videos/posters/usecase-cctv.jpg">
+          <source src="/media/videos/usecase-cctv.mp4" type="video/mp4">
+        </video>
+        <figcaption><strong>12.480 jam rekaman CCTV. Siapa yang menonton?</strong> Rekaman berjam-jam jadi data yang bisa dicari dan dirangkum.</figcaption>
+      </figure>
+    </div>
+    <p class="uc-note">Video konsep untuk memperagakan alur produk per skenario — bukan rekaman produksi pelanggan.</p>
+  </div>
+</section>
+
 <!-- MASALAH -->
 <section id="masalah" class="section">
   <div class="container">
-    <h2 class="statement">Perangkat sudah pintar.<br>Kenapa biayanya tetap naik?</h2>
+    <h2 class="statement">Perangkat sudah pintar.<br>Kenapa datanya masih diam?</h2>
     <div class="steps-grid">
       <div class="step-card">
         <span class="step-tag">ENERGI</span>
@@ -184,8 +240,10 @@
         <span class="step-tag">LANGKAH 2 · DISKUSIKAN</span>
         <h3>Anda cukup berbicara</h3>
         <p>Tanya dalam Bahasa Indonesia — "bandingkan konsumsi energi lantai 3 bulan ini
-        dengan target di dokumen OKR". Chatbot menjawab dengan menggabungkan seluruh data tersebut,
-        diperkaya model ML/DL untuk analitik lanjutan.</p>
+        dengan target di dokumen OKR", atau "mesin line 2 mana yang paling sering idle minggu ini?",
+        atau "zona mana yang paling ramai saat weekend?". Chatbot menjawab dengan menggabungkan
+        seluruh data tersebut — telemetry, dokumen, database — diperkaya model ML/DL untuk
+        analitik lanjutan.</p>
       </div>
       <div class="step-card">
         <span class="step-tag">LANGKAH 3 · WAJUDKAN</span>
@@ -270,6 +328,9 @@
 <section id="segmen" class="section section-alt">
   <div class="container">
     <h2 class="statement">Dirancang untuk yang mengelola aset fisik.</h2>
+    <p class="section-sub">Satu platform untuk berbagai industri — gedung dan fasilitas hanyalah
+    salah satu contoh penerapannya. Datanya boleh apa pun: sensor, meter, mesin, kamera,
+    dokumen, dan database — semuanya bertemu di satu workspace.</p>
     <div class="steps-grid">
       <div class="step-card">
         <h3>🏢 Gedung &amp; fasilitas</h3>
@@ -390,7 +451,7 @@
       </div>
       <div class="feature-card">
         <h3>📜 Enkripsi &amp; identitas per perangkat</h3>
-        <p>TLS untuk perangkat gedung, mutual TLS dengan sertifikat per perangkat untuk
+        <p>TLS untuk semua perangkat, mutual TLS dengan sertifikat per perangkat untuk
         instalasi serius. Setiap perangkat punya identitas dan batas izinnya sendiri.</p>
       </div>
     </div>
@@ -476,8 +537,9 @@
       <details>
         <summary>Bagaimana cara memulai?</summary>
         <p>Daftar di portal, onboard perangkat pertama, dan tanyakan sesuatu tentang datanya —
-        semuanya bisa dicoba langsung. Untuk kebutuhan gedung, fasilitas, atau proyek integrator
-        berskala lebih besar, hubungi kami dari portal.</p>
+        semuanya bisa dicoba langsung. Untuk kebutuhan lintas industri — gedung, fasilitas,
+        ruang produksi, ruang publik, atau proyek integrator berskala lebih besar — hubungi
+        kami dari portal.</p>
       </details>
     </div>
   </div>
@@ -486,9 +548,10 @@
 <!-- CTA -->
 <section class="cta">
   <div class="container">
-    <h2>Mulai dari satu panel listrik.</h2>
+    <h2>Mulai dari satu perangkat.</h2>
     <p>Yang sudah berjalan kami tawarkan; yang sedang dibangun kami katakan sedang dibangun.
-    Mulai dari satu meter hari ini — jawaban atas pertanyaan pertama Anda bisa jadi minggu ini.</p>
+    Energi, suhu, produksi, keramaian pengunjung — mulai dari satu sensor atau satu sumber data
+    hari ini; jawaban atas pertanyaan pertama Anda bisa jadi minggu ini.</p>
     <a href="https://explore.ter.asia" class="btn btn-primary btn-lg">Buka Portal Terasia</a>
   </div>
 </section>
@@ -499,7 +562,7 @@
 <footer class="footer">
   <div class="container footer-inner">
     <div>
-      <span class="logo">Tera<span class="logo-accent">sia</span></span>
+      <span class="logo"><img class="logo-mark" src="/assets/logo.svg?v=20261202" width="24" height="24" alt="Logo Terasia">Tera<span class="logo-accent">sia</span></span>
       <p class="footer-tag">Dari data perangkat jadi keputusan bisnis. Untuk Indonesia.</p>
     </div>
     <div class="footer-links">
@@ -508,7 +571,7 @@
       <a href="https://docs.ter.asia">Dokumentasi</a>
     </div>
   </div>
-  <div class="container footer-copy">© 2026 Terasia</div>
+  <div class="container footer-copy">Terasia adalah produk PT Digital Cendikia Indonesia · © 2026</div>
 </footer>
 
 <script src="nav.js" defer></script>
